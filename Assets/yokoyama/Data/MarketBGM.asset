@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55227ae6efa4e804f85bdbc528515942, type: 3}
+  m_Name: MarketBGM
+  m_EditorClassIdentifier: Assembly-CSharp::AudioData
+  _audioClip: {fileID: 8300000, guid: c193d367a98d7b1419daa29f5f01ab18, type: 3}
+  _isLoop: 0
+  _usePlayDuration: 0
+  _playDuration: 1
+  _volume: 1
+  _pitch: 1
+  _spatialBlend: 1
+  _outputMixerGroup: {fileID: -1207685580291253725, guid: f9e2ebd4120a3fd49b687f7e3e4d0815, type: 2}

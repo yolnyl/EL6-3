@@ -39,12 +39,17 @@ namespace Team3.Market
             return qty > 0 ? _costBasis[assetIndex] / qty : 0;
         }
 
+        public event Action<int, int> Bought;
+        public event Action<int, int> Sold;
+
         internal void ApplyBuy(int assetIndex, int quantity, double total)
         {
             Cash -= total;
             _holdings[assetIndex] += quantity;
             _costBasis[assetIndex] += total;
             TradeCount++;
+
+            Bought?.Invoke(assetIndex, quantity);
         }
 
         internal void ApplySell(int assetIndex, int quantity, double total)
@@ -56,6 +61,8 @@ namespace Team3.Market
                 ? Math.Max(0, _costBasis[assetIndex] - avg * quantity)
                 : 0;
             TradeCount++;
+
+            Sold?.Invoke(assetIndex, quantity);
         }
 
         internal void ResetTo(double startingCash)

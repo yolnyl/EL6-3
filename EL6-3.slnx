@@ -3,7 +3,7 @@
   <Project Path="Team3.Market.Tests.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Team3.Battle.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Team3.Editor.csproj" />
   <Project Path="Team3.Market.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
 </Solution>

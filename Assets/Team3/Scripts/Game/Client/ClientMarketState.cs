@@ -40,6 +40,7 @@ namespace Team3.Game.Client
         public event Action<string> NewsAdded;
         public event Action<TradeReceiptData> OrderCompleted;
         public event Action FinalResultsReceived;
+        public event Action<TradeReceiptData> OrderSucceeded;
 
         public IReadOnlyList<float> GetHistory(int asset) => _histories[asset];
 
@@ -204,6 +205,9 @@ namespace Team3.Game.Client
         public void NotifyOrder(TradeReceiptData receipt)
         {
             OrderCompleted?.Invoke(receipt);
+
+            if (receipt.Result == TradeResult.Success)
+                OrderSucceeded?.Invoke(receipt);
         }
 
         public static string DescribeResult(TradeResult result)

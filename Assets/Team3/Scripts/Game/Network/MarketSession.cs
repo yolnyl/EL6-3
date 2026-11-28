@@ -5,6 +5,7 @@ using Team3.Market;
 using Unity.Netcode;
 using UnityEngine;
 
+
 namespace Team3.Game.Network
 {
     /// <summary>
@@ -50,6 +51,10 @@ namespace Team3.Game.Network
 
         public MarketConfig Config => _config;
         public Exchange ServerExchange => _exchange;
+
+        
+
+
 
         /// <summary>GameTest 用のボット参加者をサーバーに登録する。</summary>
         public bool RegisterTestPlayers(int botCount)

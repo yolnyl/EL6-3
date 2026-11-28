@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55227ae6efa4e804f85bdbc528515942, type: 3}
+  m_Name: BuySE
+  m_EditorClassIdentifier: Assembly-CSharp::AudioData
+  _audioClip: {fileID: 8300000, guid: db5c7dc4ea16ddb4ebd32944cc7dabf2, type: 3}
+  _isLoop: 0
+  _usePlayDuration: 0
+  _playDuration: 1
+  _volume: 1
+  _pitch: 1
+  _spatialBlend: 0
+  _outputMixerGroup: {fileID: 55420924154434255, guid: f9e2ebd4120a3fd49b687f7e3e4d0815, type: 2}

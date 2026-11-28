@@ -46,6 +46,8 @@ namespace Team3.Market
 
         public AssetMarket GetAsset(int index) => _assets[index];
 
+
+
         // ---------------------------------------------------------------- players
 
         /// <summary>プレイヤーを登録する。登録済みならそのまま返し、表示名だけ更新する。</summary>
